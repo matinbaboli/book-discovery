@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Edu_TAS_Beginner, Inter } from "next/font/google";
 import "./globals.css";
+import Navbar from "@/components/Navbar";
 
 const EduTASBeginner = Edu_TAS_Beginner({
   variable: "--font-Edu-TAS-Beginner",
@@ -21,9 +22,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${EduTASBeginner.variable} ${InterFont.variable} h-full antialiased`}
+      className={`${EduTASBeginner.variable} ${InterFont.variable} antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Navbar/>
+
+        {children}
+      </body>
     </html>
   );
 }
