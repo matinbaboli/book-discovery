@@ -6,7 +6,7 @@ import Link from "next/link"
 
 const Navbar = () => {
     return (
-        <nav className="w-full h-16 flex justify-center items-center gap-4 border-b border-black/15 bg-white">
+        <nav className="w-full h-16 flex justify-center items-center gap-6 border-b border-black/15 bg-white fixed">
             <Button variant="ghost" size="icon-lg">
                 <Link href="./AiSearch">
                     <Image src="/icons/ai-book-search.svg" alt="ai-book-search-icon" 
@@ -26,8 +26,8 @@ const Navbar = () => {
             <Button variant="ghost" size="icon-lg">
                 <Link href="./dashboard">
                     <Image src="/icons/profile.svg" alt="profile-icon" 
-                    width={38} 
-                    height={38} 
+                    width={36} 
+                    height={36} 
                     />
                 </Link>
             </Button>

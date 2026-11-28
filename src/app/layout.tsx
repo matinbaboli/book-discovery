@@ -4,8 +4,9 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 
 const EduTASBeginner = Edu_TAS_Beginner({
-  variable: "--font-Edu-TAS-Beginner",
+  variable: "--font-Edu-loaded",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"]
 });
 
 const InterFont = Inter({

@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-    --font-heading: var(--font-Edu-TAS-Beginner);
+    --font-heading: var(--font-Edu-loaded);
     --font-sans: var(--font-Inter);
     --color-sidebar-ring: var(--sidebar-ring);
     --color-sidebar-border: var(--sidebar-border);
@@ -38,6 +38,11 @@
     --color-card: var(--card);
     --color-foreground: var(--foreground);
     --color-background: var(--background);
+    --color-main: var(--main);
+    --color-main-light: var(--main-light);
+    --color-main-very-light: var(--main-very-light);
+    --color-main-dark: var(--main-dark);
+    --color-main-background: var(--main-background);
     --radius-sm: calc(var(--radius) * 0.6);
     --radius-md: calc(var(--radius) * 0.8);
     --radius-lg: var(--radius);
@@ -80,6 +85,11 @@
     --sidebar-accent-foreground: oklch(0.205 0 0);
     --sidebar-border: oklch(0.922 0 0);
     --sidebar-ring: oklch(0.708 0 0);
+    --main: rgba(214, 93, 71, 1);
+    --main-light: rgba(233, 154, 139, 1);
+    --main-very-light: rgba(243, 197, 188, 1);
+    --main-dark: rgba(166, 62, 45, 1);
+    --main-background: rgba(250, 249, 246, 1);
 }
 
 .dark {
