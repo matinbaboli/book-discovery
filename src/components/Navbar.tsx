@@ -6,7 +6,7 @@ import Link from "next/link"
 
 const Navbar = () => {
     return (
-        <nav className="w-full h-16 flex justify-center items-center gap-6 border-b border-black/15 bg-white fixed">
+        <nav className="w-full h-16 flex justify-center items-center gap-6 border-b border-black/15 bg-white fixed z-50">
             <Button variant="ghost" size="icon-lg">
                 <Link href="./AiSearch">
                     <Image src="/icons/ai-book-search.svg" alt="ai-book-search-icon" 
