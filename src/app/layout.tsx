@@ -6,7 +6,7 @@ import Navbar from "@/components/Navbar";
 const EduTASBeginner = Edu_TAS_Beginner({
   variable: "--font-Edu-loaded",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"]
+  weight: ["400", "500", "600", "700"],
 });
 
 const InterFont = Inter({
@@ -25,8 +25,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${EduTASBeginner.variable} ${InterFont.variable} antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        <Navbar/>
+      <body className="flex min-h-full flex-col">
+        <Navbar />
 
         {children}
       </body>
