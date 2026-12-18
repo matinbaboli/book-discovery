@@ -13,11 +13,11 @@ const items = [
   { label: "System", value: "system" },
 ];
 
-const SelectUsable = () => {
+const SelectFinal = () => {
   return (
-    <Select items={items}>
-      <SelectTrigger className="w-45">
-        <SelectValue placeholder="Theme" />
+    <Select items={items} defaultValue="light">
+      <SelectTrigger className="border-0 font-medium">
+        <SelectValue />
       </SelectTrigger>
       <SelectContent>
         <SelectGroup>
@@ -32,4 +32,4 @@ const SelectUsable = () => {
   );
 };
 
-export default SelectUsable;
+export default SelectFinal;

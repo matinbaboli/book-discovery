@@ -7,20 +7,23 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import SelectUsable from "@/components/SelectUsable";
+import SelectFinal from "@/components/Minor-Customized-Components/SelectFinal";
+import BookCard from "@/components/BookCard";
 
 const MainPage = () => {
   return (
     <>
       <HeroSection />
-      <BooksBrowsingPanel />
+      <div className="relative z-10 w-full">
+        <BooksBrowsingPanel />
+      </div>
     </>
   );
 };
 
 const HeroSection = () => {
   return (
-    <section className="relative isolate flex min-h-dvh w-full flex-col items-center justify-center overflow-hidden bg-main-background">
+    <section className="sticky top-0 isolate z-0 flex h-dvh w-full flex-col items-center justify-center overflow-hidden bg-main-background">
       {/* Texture */}
       <div className="absolute inset-0 -z-10 bg-[url('/paper-texture.webp')] bg-cover bg-center opacity-35" />
 
@@ -61,12 +64,18 @@ const HeroSection = () => {
 
 const BooksBrowsingPanel = () => {
   return (
-    <section className="w-full bg-white px-3.5">
-      <div className="flex w-full justify-between">
+    <section className="w-full rounded-t-2xl bg-white px-5 pt-6 pb-10 shadow-[0px_-4px_20px_rgba(0,0,0,0.1)]">
+      <div className="mb-8 flex w-full justify-between">
         <Button variant="outline" size="icon-lg">
           <Image alt="search" src="/icons/search.svg" width={24} height={24} />
         </Button>
-        <SelectUsable />
+        <SelectFinal />
+      </div>
+      <div className="grid grid-cols-2 gap-y-7">
+        <BookCard />
+        <BookCard />
+        <BookCard />
+        <BookCard />
       </div>
     </section>
   );
