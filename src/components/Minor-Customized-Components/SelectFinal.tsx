@@ -7,28 +7,30 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 
-const items = [
-  { label: "Light", value: "light" },
-  { label: "Dark", value: "dark" },
-  { label: "System", value: "system" },
-];
-
-const SelectFinal = () => {
+const SelectFinal = ({
+  className,
+  items,
+}: {
+  className?: string;
+  items: { label: string; value: string }[];
+}) => {
   return (
-    <Select items={items} defaultValue="light">
-      <SelectTrigger className="border-0 font-medium">
-        <SelectValue />
-      </SelectTrigger>
-      <SelectContent>
-        <SelectGroup>
-          {items.map((item) => (
-            <SelectItem key={item.value} value={item.value}>
-              {item.label}
-            </SelectItem>
-          ))}
-        </SelectGroup>
-      </SelectContent>
-    </Select>
+    <div className={className}>
+      <Select items={items} defaultValue="light">
+        <SelectTrigger className="border-0 font-medium">
+          <SelectValue />
+        </SelectTrigger>
+        <SelectContent>
+          <SelectGroup>
+            {items.map((item) => (
+              <SelectItem key={item.value} value={item.value}>
+                {item.label}
+              </SelectItem>
+            ))}
+          </SelectGroup>
+        </SelectContent>
+      </Select>
+    </div>
   );
 };
 
