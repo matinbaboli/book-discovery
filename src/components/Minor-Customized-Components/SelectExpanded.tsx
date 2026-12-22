@@ -17,10 +17,13 @@ const SelectExpanded = ({
         {items.map((item, key) => {
           return (
             <Button
-              className={`${isActive === item.value ? "text-main" : "text-normal-text"} text-[13px]`}
+              className={`${isActive === item.value ? "rounded-3xl bg-main-background text-main-dark" : "text-gray-500"} text-[13px]`}
               key={key}
               variant="link"
               value={item.value}
+              onClick={() => {
+                setIsActive(item.value);
+              }}
             >
               {item.label}
             </Button>

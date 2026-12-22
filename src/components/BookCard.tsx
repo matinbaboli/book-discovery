@@ -13,17 +13,19 @@ import Rating from "./Minor-Customized-Components/Rating";
 
 const BookCard = () => {
   return (
-    <Card className="relative mx-auto w-42.5 max-w-sm rounded-none pt-0">
-      <div className="relative overflow-hidden rounded-xl">
-        <div className="absolute inset-0 z-30 bg-linear-to-t from-black/80 from-0% to-40%" />
+    <Card className="group relative w-48 cursor-pointer rounded-2xl px-2 py-1 transition-colors duration-300 hover:bg-gray-100 sm:w-70 md:w-58 lg:w-60 xl:w-75 2xl:w-80">
+      <div className="relative overflow-hidden rounded-tl-md rounded-tr-4xl rounded-br-4xl rounded-bl-md border border-l-7 border-normal-text">
+        {/* gradient */}
+        <div className="absolute inset-0 z-30 bg-linear-to-t from-black/60 from-0% to-transparent to-25% transition-opacity duration-300 group-hover:opacity-60" />
+
         <Image
           src="/test-cover.jpg"
           alt="placeholder"
-          className="relative z-20 object-cover dark:brightness-40"
+          className="relative z-20 w-48 scale-101 object-cover transition-all duration-500 group-hover:scale-105 group-hover:brightness-105 group-hover:contrast-110 group-hover:saturate-105 sm:w-70 md:w-58 lg:w-60 xl:w-75 2xl:w-80 dark:brightness-40"
           width={170}
           height={255}
         />
-        <span className="absolute bottom-0 z-30 flex w-full justify-center pb-2.5">
+        <span className="absolute bottom-0 z-30 flex w-full justify-start pb-2.5 pl-2">
           <Rating rating={4.6} />
         </span>
       </div>

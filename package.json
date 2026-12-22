@@ -19,6 +19,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-unused-imports": "^4.4.1",
     "lucide-react": "^1.70.0",
+    "motion": "^15.0.3",
     "next": "16.4.5",
     "postcss": "^8.5.32",
     "react": "19.3.0",
